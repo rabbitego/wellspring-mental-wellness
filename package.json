@@ -1,0 +1,17 @@
+{
+  "name": "wellspring",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Wellspring — Full-stack MERN Mental Health Support Platform with Google Gemini AI",
+  "scripts": {
+    "install:all": "npm install --prefix server && npm install --prefix client",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "build": "npm run build --prefix client",
+    "start": "npm start --prefix server",
+    "seed": "npm run seed --prefix server"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
